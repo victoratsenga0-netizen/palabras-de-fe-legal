@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Código para conectar Facebook — Palabras de Fe para el Mundo</title></head>
+<body style="font-family:sans-serif;max-width:640px;margin:40px auto;padding:0 16px">
+<h1>Código para conectar Facebook</h1>
+<p>Palabras de Fe para el Mundo</p>
+<p id="codigo" style="font-size:20px;word-break:break-all">Cargando…</p>
+<p>Esta página solo te muestra el código. No lo guarda ni lo manda a ningún lado. Cópialo y pégalo en el programa.</p>
+<script>
+const p = new URLSearchParams(location.search);
+const c = p.get('code');
+document.getElementById('codigo').textContent = c ? c : 'No llegó ningún código.';
+</script>
+</body>
+</html>
